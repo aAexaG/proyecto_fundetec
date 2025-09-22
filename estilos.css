@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe6f9, #f9e6ff, #fce4ec);
+    font-family: "Poppins", sans-serif;
+    color: #a83279;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.form-container {
+    background: #fff0f6;
+    border: 2px solid #f5b7d6;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.2);
+    text-align: center;
+    animation: popUp 1.2s ease;
+}
+
+@keyframes popUp {
+    0% { transform: scale(0.8); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.logo img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #ff80ab;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(255, 128, 171, 0.6);
+    object-fit: cover;
+    animation: bounce 3s infinite ease-in-out;
+    background: white; /* fondo opcional para que resalte */
+    padding: 5px;
+}
+
+
+/* Animación de rebote suave */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.form-container h2 {
+    margin-bottom: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #d81b60;
+    font-size: 24px;
+}
+
+.form-container label {
+    display: block;
+    margin: 20px 0 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #8e44ad;
+    text-align: left;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #f8bbd0;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #6a1b9a;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form-container input::placeholder {
+    color: #ba68c8;
+    opacity: 0.6;
+}
+
+.form-container input:focus {
+    border-color: #d81b60;
+    box-shadow: 0 0 10px rgba(216, 27, 96, 0.4);
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 30px;
+    background: linear-gradient(135deg, #ff80ab, #d81b60);
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(216, 27, 96, 0.3);
+}
+
+.form-container button:hover {
+    background: linear-gradient(135deg, #f06292, #ad1457);
+    transform: scale(1.05);
+}
+
+.form-container a {
+    display: block;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #8e24aa;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.form-container a:hover {
+    color: #d81b60;
+    text-decoration: underline;
+}
